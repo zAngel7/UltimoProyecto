@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PAGINA WEB</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+      <!-- ======= BARRA SUPERIOR ======= -->
+  <header class="navbar">
+    <h1 class="logo">Diccionario</h1>
+    <div class="search-area">
+      <input type="text" placeholder="Search" class="search-input" />
+      <button class="login-btn" onclick="toggleLogin()">Login</button>
+    </div>
+  </header>
+
+<main class="contenedor">
+    <!-- Columna izquierda -->
+    <section class="definicion">
+      <article class="tarjeta">
+        <h1>Tulipan</h1>
+        
+        <p><em>Hibiscus rosa-sinensis L.</em></p>
+
+        <p>
+         Tulipa contiene aproximadamente 150 especies e innumerables cantidades de híbridos y 
+         cultivares conseguidos a través de mejoramiento genético que los floricultores fueron
+          realizando desde el siglo XVI.
+
+         <a href="Tulipan.html"><i> Imagen </i></a>
+        </p>
+        
+        <button class="like-btn" onclick="addLike(this)">13 likes</button>
+      </article>
+
+</main>
+
+<main class="contenedor">
+    <!-- Columna izquierda -->
+    <section class="definicion">
+      <article class="tarjeta">
+        <h1>Peonias</h1>
+        
+        <p><em>Paeoniaceae.</em></p>
+
+        <p>
+         El único género de la familia, comprende unas 40 especies aceptadas, de las 170
+          descritas.También están aceptados unos 20 taxones infraespecíficos de los 230 descritos.
+         <a href="Peonias.html"> <i> Imagen </i></a>
+        </p>
+        
+        <button class="like-btn" onclick="addLike(this)">13 likes</button>
+      </article>
+
+</main>
+
+<main class="contenedor">
+    <!-- Columna izquierda -->
+    <section class="definicion">
+      <article class="tarjeta">
+        <h1>Lirios</h1>
+        
+        <p><em>Lilium.</em></p>
+
+        <p>
+         Comúnmente llamadas azucenas o lirios, constituyen un género con alrededor de
+          ciento diez integrantes que se incluye dentro de la familia de las liliáceas.
+         <a href="Lirios.html"> <i> Imagen </i></a>
+        </p>
+        
+        <button class="like-btn" onclick="addLike(this)">13 likes</button>
+      </article>
+
+</main>
+
+<!-- ======= SCRIPTS ======= -->
+  <script>
+    function toggleLogin() {
+      const btn = document.querySelector('.login-btn');
+      btn.textContent = btn.textContent === 'Login' ? 'Logout' : 'Login';
+    }
+
+    function removeButton() {
+      const btn = document.querySelector('.add-btn');
+      btn.remove();
+    }
+
+    function addLike(element) {
+      let count = parseInt(element.textContent);
+      count++;
+      element.textContent = count + ' likes';
+    }
+  </script>
+
+
+</body>
+</html>

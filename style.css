@@ -1,0 +1,94 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, #9e9e9e 0%);
+  color: #000000;
+}
+
+/* ==== NAVBAR ==== */
+.navbar {
+  background: linear-gradient(90deg, hwb(114 36% 52%), #0b3314);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 30px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+  border-bottom: 3px solid #030303;
+}
+
+.logo {
+  font-size: 1.9rem;
+  color: #fff;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* ==== ÁREA DE BÚSQUEDA ==== */
+.search-area {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.search-input {
+  padding: 8px 12px;
+  border: 1.5px solid #000000;
+  border-radius: 8px;
+  width: 220px;
+  background-color: #fff;
+  color: #7cb37f;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+/* ==== CONTENEDOR PRINCIPAL ==== */
+.contenedor {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 35px;
+  margin: 40px 25px;
+  flex-wrap: wrap;
+}
+
+
+/* ==== TARJETAS DE DEFINICIÓN ==== */
+.definicion {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.tarjeta {
+  background-color: #ffffff;
+  padding: 40px 25px;
+  border: 1.15px solid #468f52;
+  border-radius: 20px;
+  text-align: left;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+
+
+
+.like-btn {
+  background-color: #8ac58d;
+  border: 1.5px solid #a6dfbb;
+  padding: 6px 12px;
+  margin-top: 10px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+
+
